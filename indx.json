@@ -1,0 +1,15 @@
+{
+  "name": "Alex Johnson",
+  "age": 30,
+  "isStudent": false,
+  "courses": [
+    "Computer Science",
+    "Physics",
+    "Mathematics"
+  ],
+  "address": {
+    "street": "123 Main Street",
+    "city": "Anytown",
+    "zipCode": "12345"
+  }
+}
