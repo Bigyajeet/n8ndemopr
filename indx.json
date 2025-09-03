@@ -8,8 +8,8 @@
     "math"
   ],
   "address": {
-    "street": "123 Main Street",
+    "street": "123  Street",
     "city": "Anytown",
-    "zipCode": "1234"
+    "zipCode": "12"
   }
 }
